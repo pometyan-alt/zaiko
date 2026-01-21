@@ -1,0 +1,5 @@
+{
+  "name": "在庫から売上計算するアプリ",
+  "description": "A professional inventory and sales calculation application for managing product stock levels, deliveries (in ball counts), and real-time revenue tracking across 9 specific product types.",
+  "requestFramePermissions": []
+}
